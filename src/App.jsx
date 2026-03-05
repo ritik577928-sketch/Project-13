@@ -26,11 +26,11 @@ export default function Student() {
         <hr className="border-t-2 border-gray-300 my-4" />
 
         <h3 className="mt-3 text-lg md:text-xl text-left text-white">
-          Name: Prakhar Mishra
+          Name: Ritik Kumar
         </h3>
 
         <h3 className="mt-3 text-lg md:text-xl text-left text-white">
-          Roll No: 2500080058
+          Roll No: 2500032702
         </h3>
 
         <h3 className="mt-3 text-lg md:text-xl text-left text-white">
